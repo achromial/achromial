@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Jeremy McAllister
-- 👀 I’m interested in crazy animations + styles
-- 🌱 Currently re-learning Typescript + Angular
+- 👀 I’m interested in vibrant animations + styles
+- 🌱 Learning AI orchestration & mobile app development
 - 🏹 Aiming at the mark between performance + panache
 - 📫 How to reach me: message me!
